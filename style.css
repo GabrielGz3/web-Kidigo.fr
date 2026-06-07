@@ -1,0 +1,224 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body
+{
+ font-family: Arial, Helvetica, sans-serif;
+ background-color: #f9f9f9;
+}
+.header
+{
+ background-color: rgb(117, 30, 30);
+ padding: 15px 20px;
+}
+.nav
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo img
+{
+    border-radius: 50%;
+}
+.menu
+{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+.menu li a
+{
+    text-decoration: none;
+    color: aliceblue;
+    font-size: 16px;
+    transition: 0.3s;
+}
+.menu li a:hover
+{
+    color: red;
+}
+.cta
+{
+    text-decoration: none;
+    background-color: rgb(124, 52, 52);
+    color: black;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: bold;
+    transition: 0.3s;
+}
+.cta:hover
+{
+    background-color: rgb(241, 77, 77);
+}
+.camperas
+{
+    width: 100%;
+    padding: 30px 0;
+}
+.camperas h2
+{
+    text-align: center;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 40px;
+    letter-spacing: 2px;
+}
+.control-deslizante
+{
+    position: relative;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+.deslizante
+{
+    display: flex;
+    gap: 15px;
+    padding: 0 65px; /* Evita que las flechas laterales bloqueen el clic */
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    width: 100%;
+}
+
+.deslizante::-webkit-scrollbar
+{
+    display: none;
+}
+.camp
+{
+    min-width: 280px;
+    height: 550px;
+    flex-shrink: 0;
+    overflow: hidden;
+}
+.camp img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+.camp img:hover
+{
+    transform: scale(1.05);
+}
+.arrow
+{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 45px;
+    height: 45px;
+    border: none;
+    background: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,.15);
+    cursor: pointer;
+    font-size: 25px;
+    z-index: 10;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.left
+{
+    left: 10px;
+}
+.right
+{
+    right: 10px;
+}
+
+/* ===== MODAL ===== */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(8px);
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+.modal.show {
+    display: flex;
+}
+.modal-content {
+    background: #fff;
+    width: 90%;
+    max-width: 800px;
+    border-radius: 20px;
+    display: flex;
+    overflow: hidden;
+    position: relative;
+    animation: pop 0.25s ease;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+}
+@keyframes pop {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+.modal-img-box {
+    flex: 1;
+    background: #f5f5f5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.modal-img-box img {
+    width: 100%;
+    max-height: 500px;
+    object-fit: contain;
+}
+.modal-info {
+    flex: 1;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.modal-info h2 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+#modal-precio {
+    font-size: 22px;
+    color: green;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+#modal-desc {
+    color: #555;
+    margin-bottom: 20px;
+}
+#comprar {
+    padding: 12px;
+    border: none;
+    background: black;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+#comprar:hover {
+    background: #333;
+}
+.cerrar {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 30px;
+    cursor: pointer;
+    z-index: 1000;
+    color: #333; /* Color oscuro corregido para ser visible */
+}
+@media (max-width: 768px) {
+    .modal-content {
+        flex-direction: column;
+    }
+}

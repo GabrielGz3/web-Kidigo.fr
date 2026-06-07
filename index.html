@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kodigo.Fr</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="logo"><img src="Img/Kodigo.fr.png" alt="" width="70"></div>
+            <ul class="menu">
+                <li><a href="#">inicio</a></li>
+                <li><a href="#">sercicios</a></li>
+                <li><a href="#">contactos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<section class="camperas">
+    <h2>CAMPERAS</h2>
+
+    <div class="control-deslizante">
+        <button class="arrow left">&#10094;</button>
+
+        <div class="deslizante">
+            <div class="camp">
+                <img src="Img/Camperas/camp1.png" alt="producto1"
+                    data-nombre="Campera Adidas Blanca"
+                    data-precio="$99.999"
+                    data-desc="Campera impermeable con capucha y cierre frontal de alta calidad.">
+            </div>
+
+            <div class="camp">
+                <img src="Img/Camperas/camp2.png" alt="producto2"
+                    data-nombre="Campera Adidas Gris"
+                    data-precio="$89.999"
+                    data-desc="Campera clásica deportiva con bolsillos laterales y material rompevientos.">
+            </div>
+
+            <div class="camp">
+                <img src="Img/Camperas/camp3.png" alt="producto3"
+                    data-nombre="Campera Urbana"
+                    data-precio="$75.500"
+                    data-desc="Diseño moderno ideal para el uso diario y temporadas de media estación.">
+            </div>
+
+            <div class="camp">
+                <img src="Img/Camperas/camp5.png" alt="producto5"
+                    data-nombre="Campera Deportiva Pro"
+                    data-precio="$110.000"
+                    data-desc="Tela respirable premium optimizada para entrenamiento al aire libre.">
+            </div>
+
+            <div class="camp">
+                <img src="Img/Camperas/camp6.png" alt="producto6"
+                    data-nombre="Campera Abrigo Basic"
+                    data-precio="65.000"
+                    data-desc="Campera súper cómoda con interior acolchado para bajas temperaturas.">
+            </div>
+
+            <div class="camp">
+                <img src="Img/Camperas/camp7.png" alt="producto7"
+                    data-nombre="Rompeviento Elite"
+                    data-precio="$95.000"
+                    data-desc="Protección total contra viento y lluvia ligera. Ultraliviana e impermeable.">
+            </div>
+
+            <div class="camp">
+                <img src="Img/Camperas/camp8.png" alt="producto8"
+                    data-nombre="Campera Negra Classic"
+                    data-precio="$87.000"
+                    data-desc="Estilo urbano minimalista combinable con cualquier tipo de prenda.">
+            </div>
+
+            <div class="camp">
+                <img src="Img/Camperas/camp9.png" alt="producto9"
+                    data-nombre="Campera Hoodie Tech"
+                    data-precio="$120.000"
+                    data-desc="Incluye cordones ajustables, capucha reforzada y bolsillos con cierres ocultos.">
+            </div>
+
+            <div class="camp">
+                <img src="Img/Camperas/camp10.png" alt="producto10"
+                    data-nombre="Campera Streetwear"
+                    data-precio="$105.000"
+                    data-desc="Corte holgado de última tendencia. Ideal para looks casuales y urbanos.">
+            </div>
+        </div>
+
+        <button class="arrow right">&#10095;</button>
+    </div>
+</section>
+
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="cerrar">&times;</span>
+
+        <div class="modal-img-box">
+            <img id="modal-img" src="" alt="">
+        </div>
+
+        <div class="modal-info">
+            <h2 id="modal-nombre"></h2>
+            <p id="modal-precio"></p>
+            <p id="modal-desc"></p>
+
+            <button id="comprar">Comprar ahora 🛒</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
